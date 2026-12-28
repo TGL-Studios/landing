@@ -1,0 +1,1748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TGL Studios</title>
+<meta name="description" content="The TGL Studios site is still under construction. Join our Discord.">
+<meta name="theme-color" content="#141414">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://tglstudios.com/">
+<!-- Discord and iMessage keep the picture they saw first: a new one needs a new file name. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGL Studios">
+<meta property="og:title" content="TGL Studios">
+<meta property="og:description" content="The site is still under construction. Join our Discord.">
+<meta property="og:url" content="https://tglstudios.com/">
+<meta property="og:image" content="https://tglstudios.com/preview-1.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TGL Studios">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgAQMAAABJtOi3AAAABlBMVEXy8vIUFBTM/dRIAAAAKklEQVR42mP8z8DAwMRAKsFwQIClHknM4uEPuOwJqJIfH1iYEUoYybMIAOUhCFRI8d+6AAAAAElFTkSuQmCC">
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23141414' d='M0 0h32v32H0z'/><path fill='%23f2f2f2' d='M2 11h9v3H8v7H5v-7H2zM12 11h9v3h-6v4h3v-2h3v5h-9zM22 11h3v7h5v3h-8z'/></svg>">
+<style>
+  /* Overpass, Copyright 2021 The Overpass Project Authors, SIL Open Font License 1.1 (scripts.sil.org/OFL), cut down to basic latin */
+  @font-face {
+    font-family: Overpass;
+    font-weight: 500 800;
+    src: url(data:font/woff2;base64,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) format('woff2');
+  }
+
+  /* Everything is measured in the logo's own unit: 85 across, the ground at 30, the crane up to -17, STUDIOS from 34 to 42.
+     The unit is always an even number of the screen's real pixels, so every wall ends on a whole one. */
+  @property --u {
+    syntax: '<length>';
+    inherits: true;
+    initial-value: 4px;
+  }
+  @property --side {
+    syntax: '<length>';
+    inherits: true;
+    initial-value: 0px;
+  }
+  :root {
+    --night: #141414;
+    --paper: #f2f2f2;
+    --yellow: #f0b429;
+    --kerb: #6e6d69;
+    --side-right: #30302d;
+    --side-below: #232322;
+
+    --px: 1px;
+    --u: 4px;
+    --side: calc((100vw - 85 * var(--u)) / 2);
+    --line: max(1.5px, 0.6px + 0.15 * var(--u));
+    --edge: 1px;
+    --text: 17px;
+  }
+  @media (min-resolution: 2dppx) {
+    :root {
+      --px: 0.5px;
+    }
+  }
+  @media (min-resolution: 3dppx) {
+    :root {
+      --px: 0.33334px;
+    }
+  }
+  @supports (width: round(down, 1px, 1px)) {
+    :root {
+      --u: max(2px, round(down, min(100vw / 96, 100svh / 84, (100svh - 176px) / 61), 2 * var(--px)));
+      --side: round(down, (100vw - 85 * var(--u)) / 2, var(--px));
+      --edge: max(1px, round(0.18 * var(--u), var(--px)));
+      --text: clamp(17px, round(1.9 * var(--u), 1px), 48px);
+    }
+  }
+
+  html {
+    background: var(--night);
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    display: grid;
+    align-content: center;
+    overflow-x: clip;
+    color: var(--paper);
+    font: 500 var(--text) / 1.25 Overpass, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  p {
+    margin: 0;
+    text-align: center;
+  }
+  .word {
+    margin-top: 2.5em;
+    padding: 0 20px;
+    text-wrap: balance;
+  }
+  .way {
+    margin-top: 1.5em;
+  }
+  @media (max-height: 560px) {
+    .word {
+      margin-top: 1.1em;
+    }
+    .way {
+      margin-top: 0.7em;
+    }
+  }
+
+  /* The button is made like the letters: a plain block, and on hover the crane's yellow rises in it like a floor. */
+  .discord {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7em;
+    height: 3.1em;
+    padding: 0 1.55em 0 1.35em;
+    --deep: 0.32em;
+    background: var(--paper);
+    color: var(--night);
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    outline: 0 solid var(--yellow);
+    outline-offset: calc(var(--deep) + 3px);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .discord::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--yellow);
+    transform: scaleY(0);
+    transform-origin: 50% 100%;
+    transition: transform 0.38s cubic-bezier(0.16, 0.8, 0.28, 1);
+  }
+  .discord::after {
+    content: '';
+    position: absolute;
+    inset: 0 calc(-1 * var(--deep)) calc(-1 * var(--deep)) 0;
+    background: var(--side-right);
+    clip-path: polygon(
+      calc(100% - var(--deep)) 0,
+      100% var(--deep),
+      100% 100%,
+      var(--deep) 100%,
+      0 calc(100% - var(--deep)),
+      calc(100% - var(--deep)) calc(100% - var(--deep))
+    );
+  }
+  .discord svg,
+  .discord span {
+    position: relative;
+  }
+  .discord svg {
+    width: 1.45em;
+    height: 1.45em;
+    fill: currentColor;
+  }
+  /* Overpass sits a little high in its line. */
+  .discord span {
+    top: 0.09em;
+  }
+  .discord:focus-visible {
+    outline-width: 3px;
+  }
+  .discord:is(:focus-visible, :active)::before {
+    transform: none;
+  }
+  @media (hover: hover) {
+    .discord:hover::before {
+      transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .discord::before {
+      transition: none;
+    }
+  }
+
+  /* What stands here without any animation is the finished state: it is what is left when the building is done,
+     and what everybody gets who asked for less motion. */
+  .maker {
+    --settle: cubic-bezier(0.16, 0.8, 0.28, 1);
+    --heavy: cubic-bezier(0.55, 0, 0.2, 1);
+    position: relative;
+    width: calc(85 * var(--u));
+    height: calc(42 * var(--u));
+    margin: calc(17 * var(--u)) 0 0 var(--side);
+  }
+  .maker section,
+  .maker svg {
+    position: absolute;
+    left: calc(var(--x) * var(--u));
+    top: calc(var(--y) * var(--u));
+    width: calc(var(--w) * var(--u));
+    height: calc(var(--h) * var(--u));
+  }
+  /* Both ends of a box are rounded, not its size, so what touches keeps touching. */
+  @supports (width: round(down, 1px, 1px)) {
+    .maker section,
+    .maker svg {
+      left: round(var(--x) * var(--u), var(--px));
+      top: round(var(--y) * var(--u), var(--px));
+    }
+    .maker section {
+      width: calc(round((var(--x) + var(--w)) * var(--u), var(--px)) - round(var(--x) * var(--u), var(--px)));
+      height: calc(round((var(--y) + var(--h)) * var(--u), var(--px)) - round(var(--y) * var(--u), var(--px)));
+    }
+  }
+  .maker .clip {
+    overflow: hidden;
+  }
+  .maker .all {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .maker svg {
+    overflow: visible;
+    fill: var(--paper);
+    shape-rendering: crispEdges;
+  }
+  .maker .wall {
+    background: var(--paper);
+  }
+  .maker .smooth {
+    shape-rendering: auto;
+  }
+  /* Letters are solid blocks lit from the top left: these are the sides that lie in the shade. */
+  .maker .depth {
+    fill: var(--side-right);
+  }
+  .maker .below {
+    fill: var(--side-below);
+  }
+  .maker.struck :is(.letter, .crane, .load, .block) {
+    visibility: hidden;
+  }
+  .sky,
+  .air {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    pointer-events: none;
+  }
+  .sky {
+    position: fixed;
+    height: 100lvh;
+    z-index: -1;
+  }
+  .maker .thin {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: var(--line);
+    shape-rendering: auto;
+  }
+  .maker .thin path,
+  .maker .steel path {
+    vector-effect: non-scaling-stroke;
+  }
+  .maker .plan {
+    stroke: var(--kerb);
+  }
+  .maker .ground {
+    left: calc(-1 * var(--side));
+    width: 100vw;
+    height: var(--edge);
+    background: var(--kerb);
+  }
+  .maker .ground,
+  .maker .body,
+  .maker .plan,
+  .maker .frame,
+  .maker .stock,
+  .maker .beam,
+  .maker .spreader,
+  .maker .sling {
+    opacity: 0;
+  }
+  .maker .steel path {
+    fill: none;
+    stroke: var(--yellow);
+    stroke-width: var(--line);
+  }
+  .maker .steel .solid {
+    fill: var(--yellow);
+    stroke: none;
+  }
+  .maker .steel .bend {
+    vector-effect: none;
+    stroke-width: 0.26;
+  }
+  /* The mast ends on the roof it stands on. */
+  .maker .mast {
+    clip-path: inset(calc(-10 * var(--u)) calc(-2 * var(--u)) 0);
+  }
+  .maker .rope {
+    background: var(--yellow);
+    transform-origin: 0 0;
+    transform: scaleY(0.0679);
+  }
+  .maker .hoist {
+    transform: translateY(calc(-2.5 * var(--u)));
+  }
+  .maker .top,
+  .maker .jib {
+    transform-origin: 86.6% 71.4%;
+  }
+  .maker .swing {
+    transform-origin: 50% 0;
+  }
+  .maker .top,
+  .maker .trolley,
+  .maker .swing,
+  .maker .hoist,
+  .maker .rope {
+    will-change: transform;
+  }
+
+  /* The building, five seconds. Only transform and opacity change, and never of something inside an svg. */
+  @media (prefers-reduced-motion: no-preference) {
+    .maker.first .crane {
+      overflow: hidden;
+    }
+    .maker.first :is(.wall, .frame, .plan, .stock, .beam, .riser, .sign) {
+      will-change: transform, opacity;
+    }
+    .maker.first .ground {
+      opacity: 1;
+      animation:
+        draw 0.6s var(--settle) both,
+        gone 0.5s 4.5s ease-in-out forwards;
+    }
+    .maker.first .plan {
+      animation: plan 0.3s ease-out both;
+    }
+    .maker.first .load {
+      animation: show 0.3s 1.6s ease-out both;
+    }
+    .maker.first .wall,
+    .maker.first .frame {
+      opacity: 1;
+      animation: climb-2 0.44s both;
+    }
+    /* A letter is built from parts, and once it is done it is one piece, without joints. */
+    .maker.first .body {
+      opacity: 1;
+      animation: gone 0.01s var(--done) forwards;
+    }
+    .maker.first .whole {
+      animation: show 0.01s var(--done) both;
+    }
+    .maker.first .block {
+      animation: show 0.5s var(--done) ease-out both;
+    }
+    .maker.first .six {
+      animation-name: climb-6;
+      animation-duration: 1.44s;
+    }
+    .maker.first .four {
+      animation-name: climb-4;
+      animation-duration: 0.56s;
+    }
+    .maker.first .plan,
+    .maker.first .wall,
+    .maker.first .frame {
+      animation-delay: var(--at);
+    }
+    /* The crane builds for five seconds, so 1% of it is 50 ms. */
+    .maker.first .riser {
+      animation: rise 5s both;
+    }
+    .maker.first .top {
+      animation:
+        slew 5s both,
+        out 5s both;
+    }
+    .maker.first .jib {
+      animation: bow 5s both;
+    }
+    .maker.first .trolley {
+      animation: travel 5s both;
+    }
+    .maker.first .swing {
+      animation: swing 5s both;
+    }
+    .maker.first .hoist {
+      animation: hoist 5s both;
+    }
+    .maker.first .rope {
+      animation: rope 5s both;
+    }
+    .maker.first .spreader {
+      animation: fold 5s both;
+    }
+    .maker.first .hook {
+      animation: unfold 5s both;
+    }
+    .maker.first .beam {
+      animation: carried 5s both;
+    }
+    .maker.first .stock-1 {
+      animation: until 5s both;
+    }
+    .maker.first .stock-2 {
+      animation: until-2 5s both;
+    }
+    .maker.first .scaffold {
+      animation: until 5s both;
+    }
+    .maker.first .bar-t {
+      animation: from 5s both;
+    }
+    .maker.first .bar-g {
+      animation: from-2 5s both;
+    }
+    .maker.first .sign {
+      animation: stand 0.6s var(--at) var(--settle) both;
+    }
+  }
+
+  @keyframes draw {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: none;
+    }
+  }
+  @keyframes plan {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 0.8;
+    }
+  }
+  @keyframes climb-2 {
+    0% {
+      transform: translateY(103%);
+      animation-timing-function: var(--settle);
+    }
+    50% {
+      transform: translateY(50%);
+      animation-timing-function: var(--settle);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes climb-4 {
+    0% {
+      transform: translateY(103%);
+      animation-timing-function: var(--settle);
+    }
+    25% {
+      transform: translateY(75%);
+      animation-timing-function: var(--settle);
+    }
+    50% {
+      transform: translateY(50%);
+      animation-timing-function: var(--settle);
+    }
+    75% {
+      transform: translateY(25%);
+      animation-timing-function: var(--settle);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes climb-6 {
+    0% {
+      transform: translateY(103%);
+      animation-timing-function: var(--settle);
+    }
+    16.667% {
+      transform: translateY(83.333%);
+      animation-timing-function: var(--settle);
+    }
+    33.333% {
+      transform: translateY(66.667%);
+      animation-timing-function: var(--settle);
+    }
+    50% {
+      transform: translateY(50%);
+      animation-timing-function: var(--settle);
+    }
+    66.667% {
+      transform: translateY(33.333%);
+      animation-timing-function: var(--settle);
+    }
+    83.333% {
+      transform: translateY(16.667%);
+      animation-timing-function: var(--settle);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes bow {
+    0%,
+    36% {
+      transform: none;
+      animation-timing-function: ease-out;
+    }
+    38.5%,
+    58% {
+      transform: rotate(-0.4deg);
+      animation-timing-function: ease-in-out;
+    }
+    60.5% {
+      transform: rotate(0.14deg);
+      animation-timing-function: ease-in-out;
+    }
+    63%,
+    71% {
+      transform: none;
+      animation-timing-function: ease-out;
+    }
+    73.5%,
+    83% {
+      transform: rotate(-0.4deg);
+      animation-timing-function: ease-in-out;
+    }
+    85.5%,
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes travel {
+    0%,
+    40% {
+      transform: none;
+      animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1);
+    }
+    54%,
+    61% {
+      transform: translateX(calc(-31 * var(--u)));
+      animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1);
+    }
+    70%,
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes swing {
+    0%,
+    40% {
+      transform: none;
+      animation-timing-function: ease-in-out;
+    }
+    44% {
+      transform: rotate(-2.2deg);
+      animation-timing-function: ease-in-out;
+    }
+    50% {
+      transform: rotate(1.7deg);
+      animation-timing-function: ease-in-out;
+    }
+    53.5% {
+      transform: rotate(-0.7deg);
+      animation-timing-function: ease-in-out;
+    }
+    56.5%,
+    61% {
+      transform: none;
+      animation-timing-function: ease-in-out;
+    }
+    64% {
+      transform: rotate(1.8deg);
+      animation-timing-function: ease-in-out;
+    }
+    68% {
+      transform: rotate(-1.2deg);
+      animation-timing-function: ease-in-out;
+    }
+    70.5%,
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes carried {
+    0%,
+    35.6% {
+      opacity: 0;
+    }
+    35.7%,
+    59% {
+      opacity: 1;
+    }
+    59.1%,
+    70.6% {
+      opacity: 0;
+    }
+    70.7%,
+    83.8% {
+      opacity: 1;
+    }
+    83.9%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes until {
+    0%,
+    36.2% {
+      opacity: 1;
+    }
+    36.3%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes until-2 {
+    0%,
+    71.2% {
+      opacity: 1;
+    }
+    71.3%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes from {
+    0%,
+    58.4% {
+      opacity: 0;
+    }
+    58.5%,
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes from-2 {
+    0%,
+    83.3% {
+      opacity: 0;
+    }
+    83.4%,
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes stand {
+    from {
+      transform: translateY(112%);
+    }
+    to {
+      transform: none;
+    }
+  }
+  @keyframes show {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes rise {
+    0%,
+    10% {
+      transform: translateY(100%);
+      animation-timing-function: var(--settle);
+    }
+    12.5% {
+      transform: translateY(80%);
+      animation-timing-function: var(--settle);
+    }
+    15% {
+      transform: translateY(60%);
+      animation-timing-function: var(--settle);
+    }
+    17.5% {
+      transform: translateY(40%);
+      animation-timing-function: var(--settle);
+    }
+    20% {
+      transform: translateY(20%);
+      animation-timing-function: var(--settle);
+    }
+    23%,
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes slew {
+    0%,
+    17.5% {
+      transform: scaleX(0.05);
+      animation-timing-function: var(--heavy);
+    }
+    31%,
+    100% {
+      transform: none;
+    }
+  }
+  @keyframes out {
+    0%,
+    18.4% {
+      opacity: 0;
+    }
+    18.5%,
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes hoist {
+    0%,
+    30% {
+      transform: translateY(calc(-2.5 * var(--u)));
+      animation-timing-function: var(--heavy);
+    }
+    35.5%,
+    36.5% {
+      transform: translateY(calc(3.6 * var(--u)));
+      animation-timing-function: var(--heavy);
+    }
+    43%,
+    51% {
+      transform: translateY(calc(-2.5 * var(--u)));
+      animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    58%,
+    59.5% {
+      transform: none;
+      animation-timing-function: var(--heavy);
+    }
+    63%,
+    65.5% {
+      transform: translateY(calc(-2.5 * var(--u)));
+      animation-timing-function: var(--heavy);
+    }
+    70.5%,
+    71.5% {
+      transform: translateY(calc(12.6 * var(--u)));
+      animation-timing-function: var(--heavy);
+    }
+    79%,
+    79.5% {
+      transform: translateY(calc(-1.6 * var(--u)));
+      animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    83%,
+    84% {
+      transform: none;
+      animation-timing-function: var(--heavy);
+    }
+    87%,
+    100% {
+      transform: translateY(calc(-2.5 * var(--u)));
+    }
+  }
+  @keyframes rope {
+    0%,
+    30% {
+      transform: scaleY(0.0679);
+      animation-timing-function: var(--heavy);
+    }
+    35.5%,
+    36.5% {
+      transform: scaleY(0.4444);
+      animation-timing-function: var(--heavy);
+    }
+    43%,
+    51% {
+      transform: scaleY(0.0679);
+      animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    58%,
+    59.5% {
+      transform: scaleY(0.2222);
+      animation-timing-function: var(--heavy);
+    }
+    63%,
+    65.5% {
+      transform: scaleY(0.0679);
+      animation-timing-function: var(--heavy);
+    }
+    70.5%,
+    71.5% {
+      transform: none;
+      animation-timing-function: var(--heavy);
+    }
+    79%,
+    79.5% {
+      transform: scaleY(0.1235);
+      animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    83%,
+    84% {
+      transform: scaleY(0.2222);
+      animation-timing-function: var(--heavy);
+    }
+    87%,
+    100% {
+      transform: scaleY(0.0679);
+    }
+  }
+  /* What lifted the long beams folds up, and a plain hook is left for the small things. */
+  @keyframes fold {
+    0%,
+    88% {
+      opacity: 1;
+      transform: none;
+      animation-timing-function: var(--heavy);
+    }
+    92.5% {
+      opacity: 1;
+      transform: scaleX(0.25);
+    }
+    94%,
+    100% {
+      opacity: 0;
+      transform: scaleX(0.14);
+    }
+  }
+  @keyframes unfold {
+    0%,
+    92.5% {
+      opacity: 0;
+    }
+    94%,
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes gone {
+    to {
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="maker first" role="img" aria-label="TGL Studios">
+    <section class="site all">
+      <section class="ground" style="--y: 30"></section>
+      <svg class="thin plan" style="--x: 0; --y: 0; --w: 28; --h: 30; --at: 0.1s" viewBox="0 0 28 30">
+        <path d="M.2 .2H27.8V8.2H17.8V29.8H10.2V8.2H.2z" />
+      </svg>
+      <svg class="thin plan" style="--x: 31; --y: 0; --w: 28; --h: 30; --at: 0.22s" viewBox="0 0 28 30">
+        <path d="M.2 .2H27.8V8.2H8V21.8H20V14.2H27.8V29.8H.2z" />
+      </svg>
+      <svg class="thin plan" style="--x: 62; --y: 0; --w: 23; --h: 30; --at: 0.34s" viewBox="0 0 23 30">
+        <path d="M.2 .2H8.2V21.8H22.8V29.8H.2z" />
+      </svg>
+    </section>
+    <svg class="block smooth" style="--x: 0; --y: 0; --w: 28; --h: 30; --done: 2.95s" viewBox="0 0 28 30"><path class="depth" d="M28 0L28 8.4L29.3 9.7L29.3 1.3zM18 8.4L18 30L19.3 31.3L19.3 9.7z" /><path class="depth below" d="M28 8.4L18 8.4L19.3 9.7L29.3 9.7zM18 30L10 30L11.3 31.3L19.3 31.3zM10 8.4L0 8.4L1.3 9.7L11.3 9.7z" /></svg>
+    <svg class="block smooth" style="--x: 31; --y: 0; --w: 28; --h: 30; --done: 4.42s" viewBox="0 0 28 30"><path class="depth" d="M28 0L28 8.4L29.3 9.7L29.3 1.3zM8.2 8.4L8.2 21.6L9.5 22.9L9.5 9.7zM28 14L28 30L29.3 31.3L29.3 15.3z" /><path class="depth below" d="M28 8.4L8.2 8.4L9.5 9.7L29.3 9.7zM28 30L0 30L1.3 31.3L29.3 31.3z" /></svg>
+    <svg class="block smooth" style="--x: 62; --y: 0; --w: 28; --h: 30; --done: 3.02s" viewBox="0 0 28 30"><path class="depth" d="M8.4 0L8.4 21.6L9.7 22.9L9.7 1.3zM23 21.6L23 30L24.3 31.3L24.3 22.9z" /><path class="depth below" d="M23 30L0 30L1.3 31.3L24.3 31.3z" /></svg>
+    <section class="letter clip" style="--x: 0; --y: 0; --w: 28; --h: 30">
+      <svg class="whole all" viewBox="0 0 28 30" style="--done: 2.95s"><path d="M0 0h28v8.4H18V30h-8V8.4H0z" /></svg>
+      <section class="body all" style="--done: 2.95s">
+        <section class="clip" style="--x: 10; --y: 8.4; --w: 8; --h: 21.6">
+          <section class="all wall six" style="--at: 0.76s"></section>
+        </section>
+        <section class="clip" style="--x: 10; --y: 8.4; --w: 8; --h: 21.6">
+          <svg class="all thin frame six" style="--at: 0.5s" viewBox="0 0 8 21.6">
+            <path d="M.2 3.8V.2H7.8V3.8zM2.75 .2V3.8M5.25 .2V3.8" />
+          </svg>
+        </section>
+        <svg class="bar-t" style="--x: 0; --y: 0; --w: 28; --h: 8.4" viewBox="0 0 28 8.4">
+          <path d="M0 0h28v8.4H18v.5h-8v-.5H0z" />
+        </svg>
+      </section>
+    </section>
+    <section class="letter clip" style="--x: 31; --y: 0; --w: 28; --h: 30">
+      <svg class="whole all" viewBox="0 0 28 30" style="--done: 4.42s"><path d="M0 0h28v8.4H8.2v13.2h11.6V14H28v16H0z" /></svg>
+      <section class="body all" style="--done: 4.42s">
+        <section class="clip" style="--x: 0; --y: 21.6; --w: 28; --h: 8.4">
+          <section class="all wall" style="--at: 0.6s"></section>
+        </section>
+        <section class="stock stock-2 clip" style="--x: 0; --y: 12.6; --w: 28; --h: 8.4">
+          <section class="all wall" style="--at: 0.98s"></section>
+        </section>
+        <section class="stock stock-1 clip" style="--x: 0; --y: 3.6; --w: 28; --h: 8.4">
+          <section class="all wall" style="--at: 1.34s"></section>
+        </section>
+        <section class="scaffold clip" style="--x: 0; --y: 3.6; --w: 28; --h: 26.4">
+          <svg class="all thin frame six" style="--at: 0.36s" viewBox="0 0 28 26.4">
+            <path d="M.2 4.6V.2H27.8V4.6zM5.25 .2V4.6M10.25 .2V4.6M17.75 .2V4.6M22.75 .2V4.6" />
+          </svg>
+        </section>
+        <section class="clip" style="--x: 0; --y: 8.4; --w: 8.2; --h: 13.2">
+          <section class="all wall four" style="--at: 3.66s"></section>
+        </section>
+        <section class="clip" style="--x: 19.8; --y: 14; --w: 8.2; --h: 7.6">
+          <section class="all wall" style="--at: 3.96s"></section>
+        </section>
+        <section class="clip" style="--x: 0; --y: 8.4; --w: 8.2; --h: 13.2">
+          <svg class="all thin frame four" style="--at: 3.52s" viewBox="0 0 8.2 13.2">
+            <path d="M.2 3.5V.2H8V3.5zM2.75 .2V3.5M5.25 .2V3.5" />
+          </svg>
+        </section>
+        <section class="clip" style="--x: 19.8; --y: 14; --w: 8.2; --h: 7.6">
+          <svg class="all thin frame" style="--at: 3.76s" viewBox="0 0 8.2 7.6">
+            <path d="M.2 4V.2H8V4zM2.75 .2V4M5.25 .2V4" />
+          </svg>
+        </section>
+        <svg class="bar-g" style="--x: 0; --y: 0; --w: 28; --h: 8.4" viewBox="0 0 28 8.4">
+          <path d="M0 0h28v8.4H8.2v.5H0z" />
+        </svg>
+      </section>
+    </section>
+    <section class="letter clip" style="--x: 62; --y: 0; --w: 23; --h: 30">
+      <svg class="whole all" viewBox="0 0 23 30" style="--done: 3.02s"><path d="M0 0h8.4v21.6H23V30H0z" /></svg>
+      <section class="body all" style="--done: 3.02s">
+        <section class="clip" style="--x: 0; --y: 0; --w: 8.4; --h: 21.6">
+          <section class="all wall six" style="--at: 1.56s"></section>
+        </section>
+        <section class="clip" style="--x: 0; --y: 21.6; --w: 23; --h: 8.4">
+          <section class="all wall" style="--at: 0.36s"></section>
+        </section>
+        <section class="clip" style="--x: 0; --y: 0; --w: 8.4; --h: 21.6">
+          <svg class="all thin frame six" style="--at: 1.3s" viewBox="0 0 8.4 21.6">
+            <path d="M.2 3.8V.2H8.2V3.8zM2.75 .2V3.8M5.25 .2V3.8" />
+          </svg>
+        </section>
+        <section class="clip" style="--x: 0; --y: 21.6; --w: 23; --h: 8.4">
+          <svg class="all thin frame" style="--at: 0.24s" viewBox="0 0 23 8.4">
+            <path d="M.2 4.4V.2H22.8V4.4zM5.25 .2V4.4M10.25 .2V4.4M15.25 .2V4.4" />
+          </svg>
+        </section>
+      </section>
+    </section>
+    <svg class="load smooth steel" style="--x: 70.8; --y: 20; --w: 2.2; --h: 1.6" viewBox="0 0 2.2 1.6">
+      <path class="solid" d="M0 0h1.03v.46H0zM1.17 0H2.2v.46H1.17zM0 .57h.46v.46H0zM.6 .57h1v.46h-1zM1.74 .57h.46v.46h-.46zM0 1.14h1.03v.46H0zM1.17 1.14H2.2v.46H1.17z" />
+    </svg>
+    <section class="crane" style="--x: -6; --y: -19; --w: 97; --h: 40.6">
+      <section class="riser all">
+        <svg class="mast smooth steel" style="--x: 82.4; --y: 12; --w: 3.2; --h: 28.6" viewBox="0 0 3.2 28.6">
+          <path
+            d="M.2 0V30M3 0V30M.2 0L3 3L0.2 6L3 9L0.2 12L3 15L0.2 18L3 21L0.2 24L3 27L0.2 30M.2 6H3M.2 12H3M.2 18H3M.2 24H3"
+          />
+          <path d="M.2 0V-3.2L1.1 -9H2.1L3 -3.2V0M.2 -3.2H3M.7 -6.1H2.5" />
+          <path class="solid" d="M-.4 -1.4h4v1.6h-4z" />
+        </svg>
+        <section class="top" style="--x: 0; --y: 0; --w: 97; --h: 14">
+          <svg class="jib all smooth steel" viewBox="-6 -19 97 14">
+            <path
+              d="M-2.5 -8H89M0 -10H89M-2.5 -8L0 -10M75.5 -8L73 -8L70.5 -10L68 -8L65.5 -10L63 -8L60.5 -10L58 -8L55.5 -10L53 -8L50.5 -10L48 -8L45.5 -10L43 -8L40.5 -10L38 -8L35.5 -10L33 -8L30.5 -10L28 -8L25.5 -10L23 -8L20.5 -10L18 -8L15.5 -10L13 -8L10.5 -10L8 -8L5.5 -10L3 -8L0.5 -10"
+            />
+            <path d="M78 -16.5L50 -10M78 -16.5L22 -10M78 -16.5L88 -10" />
+            <path class="solid" d="M84.5 -8.8h4.5v4.4h-4.5z" />
+            <path class="solid" d="M73.6 -8h2.5v3.6h-2.5zm.6.9v1.4h1v-1.4z" />
+          </svg>
+          <section class="trolley" style="--x: 44; --y: 11; --w: 14; --h: 5">
+            <svg class="smooth steel" style="--x: 5; --y: -0.3; --w: 4; --h: 1.4" viewBox="0 0 4 1.4">
+              <path class="solid" d="M0 0h4v.9H0z" />
+            </svg>
+            <section class="swing all">
+              <section class="rope" style="--x: 6.8; --y: 0; --w: 0.4; --h: 16.2"></section>
+              <section class="hoist" style="--x: 0; --y: 3.6; --w: 14; --h: 4.4">
+                <svg class="spreader all smooth steel" viewBox="0 0 14 4.4">
+                  <path class="solid" d="M.4 3.9h13.2v.5H.4z" />
+                  <path d="M7 1.2L1.4 4M7 1.2L12.6 4" />
+                </svg>
+                <svg class="hook all smooth steel" viewBox="0 0 14 4.4">
+                  <path class="bend" d="M7 1.2V1.7A.4 .4 0 1 1 6.6 2.1" />
+                </svg>
+                <svg class="sling smooth steel" style="--x: 5.9; --y: 2.3; --w: 2.2; --h: 0.9" viewBox="0 0 2.2 .9">
+                  <path d="M.15 .9L1.1 .15L2.05 .9" />
+                </svg>
+                <svg class="all smooth steel" viewBox="0 0 14 4.4">
+                  <path class="solid" d="M6.2 0h1.6v1.4H6.2z" />
+                </svg>
+                <svg class="beam" style="--x: -7; --y: 4.4; --w: 28; --h: 8.4" viewBox="0 0 28 8.4">
+                  <path d="M0 0h28v8.4H0z" />
+                </svg>
+              </section>
+            </section>
+          </section>
+        </section>
+      </section>
+    </section>
+    <section class="name clip" style="--x: 0; --y: 34; --w: 86; --h: 8.6">
+      <svg class="sign" style="--x: 0; --y: 0; --w: 9; --h: 8; --at: 4.2s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M9 0L9 1.6L9.55 2.15L9.55 0.55zM1.6 1.6L1.6 3.2L2.15 3.75L2.15 2.15zM9 3.2L9 8L9.55 8.55L9.55 3.75z" /><path class="depth below" d="M9 1.6L1.6 1.6L2.15 2.15L9.55 2.15zM9 8L0 8L0.55 8.55L9.55 8.55zM7.4 4.8L0 4.8L0.55 5.35L7.95 5.35z" /><path d="M0 0h9v1.6h-7.4v1.6h7.4V8h-9v-1.6h7.4v-1.6h-7.4z" /></svg>
+      <svg class="sign" style="--x: 13.9; --y: 0; --w: 9; --h: 8; --at: 4.27s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M9 0L9 1.6L9.55 2.15L9.55 0.55zM5.3 1.6L5.3 8L5.85 8.55L5.85 2.15z" /><path class="depth below" d="M9 1.6L5.3 1.6L5.85 2.15L9.55 2.15zM5.3 8L3.7 8L4.25 8.55L5.85 8.55zM3.7 1.6L0 1.6L0.55 2.15L4.25 2.15z" /><path d="M0 0h9v1.6H5.3V8H3.7V1.6H0z" /></svg>
+      <svg class="sign" style="--x: 27.8; --y: 0; --w: 9; --h: 8; --at: 4.34s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M1.6 0L1.6 6.4L2.15 6.95L2.15 0.55zM9 0L9 8L9.55 8.55L9.55 0.55z" /><path class="depth below" d="M9 8L0 8L0.55 8.55L9.55 8.55z" /><path d="M0 0h1.6v6.4h5.8V0H9v8H0z" /></svg>
+      <svg class="sign" style="--x: 41.7; --y: 0; --w: 9; --h: 8; --at: 4.41s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M9 2L9 6L9.55 6.55L9.55 2.55zM9 6L7 8L7.55 8.55L9.55 6.55zM1.6 1.6L1.6 6.4L2.15 6.95L2.15 2.15z" /><path class="depth below" d="M7 8L0 8L0.55 8.55L7.55 8.55zM7.4 1.6L1.6 1.6L2.15 2.15L7.95 2.15z" /><path d="M0 0h7l2 2v4l-2 2h-7zM1.6 1.6v4.8h5.8v-4.8z" /></svg>
+      <svg class="sign" style="--x: 55.6; --y: 0; --w: 1.6; --h: 8; --at: 4.48s" viewBox="0 0 1.6 8" fill-rule="evenodd"><path class="depth" d="M1.6 0L1.6 8L2.15 8.55L2.15 0.55z" /><path class="depth below" d="M1.6 8L0 8L0.55 8.55L2.15 8.55z" /><path d="M0 0h1.6v8H0z" /></svg>
+      <svg class="sign" style="--x: 62.1; --y: 0; --w: 9; --h: 8; --at: 4.55s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M9 0L9 8L9.55 8.55L9.55 0.55zM1.6 1.6L1.6 6.4L2.15 6.95L2.15 2.15z" /><path class="depth below" d="M9 8L0 8L0.55 8.55L9.55 8.55zM7.4 1.6L1.6 1.6L2.15 2.15L7.95 2.15z" /><path d="M0 0h9v8h-9zM1.6 1.6v4.8h5.8v-4.8z" /></svg>
+      <svg class="sign" style="--x: 76; --y: 0; --w: 9; --h: 8; --at: 4.62s" viewBox="0 0 9 8" fill-rule="evenodd"><path class="depth" d="M9 0L9 1.6L9.55 2.15L9.55 0.55zM1.6 1.6L1.6 3.2L2.15 3.75L2.15 2.15zM9 3.2L9 8L9.55 8.55L9.55 3.75z" /><path class="depth below" d="M9 1.6L1.6 1.6L2.15 2.15L9.55 2.15zM9 8L0 8L0.55 8.55L9.55 8.55zM7.4 4.8L0 4.8L0.55 5.35L7.95 5.35z" /><path d="M0 0h9v1.6h-7.4v1.6h7.4V8h-9v-1.6h7.4v-1.6h-7.4z" /></svg>
+    </section>
+  </section>
+  <p class="word">This site is still under construction.</p>
+  <p class="way">
+    <a class="discord" href="https://discord.tglstudios.com">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" /></svg>
+      <span>Join our Discord</span>
+    </a>
+  </p>
+</main>
+<script>
+  // The style sheet builds the logo by itself. This is what happens after that: the crane goes on working.
+  (() => {
+    const maker = document.querySelector('.maker');
+    const find = name => maker.querySelector(name);
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const between = (a, b) => a + Math.random() * (b - a);
+    const pick = list => list[Math.floor(Math.random() * list.length)];
+
+    // The parts of the letters that are drawn are drawn again for the size they have now, with every corner on a whole pixel.
+    const shapes = new Map();
+    let unit = 0;
+    const corners = d => {
+      const lines = [];
+      let x = 0;
+      let y = 0;
+      for (const [, letter, numbers] of d.matchAll(/([a-z])([^a-z]*)/gi)) {
+        const n = (numbers.match(/-?\d*\.?\d+/g) || []).map(Number);
+        const kind = letter.toLowerCase();
+        const still = letter === kind ? 1 : 0;
+        if (kind === 'z') [x, y] = lines.at(-1)[0];
+        else if (kind === 'h') x = x * still + n[0];
+        else if (kind === 'v') y = y * still + n[0];
+        else [x, y] = [x * still + n[0], y * still + n[1]];
+        if (kind === 'm') lines.push([]);
+        if (kind !== 'z') lines.at(-1).push([x, y]);
+      }
+      return lines;
+    };
+    const draw = () => {
+      const now = Math.round(parseFloat(getComputedStyle(maker).getPropertyValue('--u')) * devicePixelRatio);
+      if (!now || now === unit) return;
+      unit = now;
+      const whole = n => Math.round(n * unit) / unit;
+      shapes.forEach((lines, path) => path.setAttribute('d', lines.map(line => `M${line.map(point => point.map(whole).join(' ')).join('L')}z`).join('')));
+    };
+    for (const path of maker.querySelectorAll('svg:not(.smooth, .thin) path:not(.depth)')) shapes.set(path, corners(path.getAttribute('d')));
+    addEventListener('resize', draw);
+
+    // Zoomed pages and some phones have no whole number of pixels to the css pixel, and only a script can know.
+    const measure = () => {
+      document.documentElement.style.setProperty('--px', 1 / devicePixelRatio + ((64 / devicePixelRatio) % 1 ? 0.000005 : 0) + 'px');
+      draw();
+      matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener('change', measure, { once: true });
+    };
+    measure();
+
+    // Nothing moves in a tab nobody looks at. Waiting is an animation too, so it stops with the rest.
+    const held = new Set();
+    const hold = animation => {
+      animation.pause();
+      held.add(animation);
+    };
+    const look = () => {
+      if (document.hidden) {
+        for (const animation of document.getAnimations()) if (animation.playState === 'running') hold(animation);
+      } else {
+        for (const animation of held) if (animation.playState === 'paused') animation.play();
+        held.clear();
+      }
+    };
+    document.addEventListener('visibilitychange', look);
+
+    let alive = false;
+    const play = (element, frames, options) => {
+      if (!alive) return Promise.reject();
+      const animation = element.animate(frames, options);
+      if (document.hidden) hold(animation);
+      return animation.finished;
+    };
+    const wait = seconds => play(maker, null, seconds * 1000);
+    const heavy = 'cubic-bezier(0.5, 0, 0.25, 1)';
+    const move = (element, to, seconds, easing = heavy) => {
+      const from = element.style.transform || getComputedStyle(element).transform;
+      element.style.transform = to;
+      return play(element, [{ transform: from }, { transform: to }], { duration: seconds * 1000, easing });
+    };
+
+    // The crane. Its trolley is at 45 when it stands still, and the hook hangs highest at -2.5.
+    const crane = {
+      top: find('.top'),
+      jib: find('.jib'),
+      trolley: find('.trolley'),
+      swing: find('.swing'),
+      hoist: find('.hoist'),
+      rope: find('.rope'),
+      sling: find('.sling')
+    };
+    const ground = find('.ground');
+    const high = -2.5;
+    let at = 45;
+    let hung = high;
+    const travel = async (x, weight = 1) => {
+      const way = x - at;
+      if (Math.abs(way) < 0.1) return;
+      const seconds = 1.3 + Math.abs(way) * 0.075;
+      const lean = Math.sign(way) * weight * Math.min(3.4, 1.2 + Math.abs(way) * 0.09);
+      const share = seconds / (seconds + 2);
+      const after = part => share + (1 - share) * part;
+      at = x;
+      const swung = [
+        [0, 0],
+        [share * 0.28, lean],
+        [share * 0.55, lean * 0.15],
+        [share * 0.92, -lean],
+        [after(0.3), lean * 0.45],
+        [after(0.65), -lean * 0.18],
+        [1, 0]
+      ].map(([offset, angle]) => ({ offset, transform: `rotate(${angle}deg)`, easing: 'ease-in-out' }));
+      await Promise.all([
+        move(crane.trolley, `translateX(calc(${x - 45} * var(--u)))`, seconds),
+        play(crane.swing, swung, (seconds + 2) * 1000)
+      ]);
+    };
+    // The rope gets longer by exactly what the hook goes down: the same time and the same curve, or they part.
+    const lower = (to, slow = 1) => {
+      const seconds = (0.9 + Math.abs(to - hung) * 0.065) * slow;
+      hung = to;
+      return Promise.all([
+        move(crane.hoist, `translateY(calc(${to} * var(--u)))`, seconds),
+        move(crane.rope, `scaleY(${(3.6 + to) / 16.2})`, seconds)
+      ]);
+    };
+    const slew = async () => {
+      await move(crane.top, `scaleX(${between(0.76, 0.9)})`, between(4.5, 7), 'cubic-bezier(0.45, 0, 0.3, 1)');
+      await wait(between(0.6, 2.5));
+      await move(crane.top, 'scaleX(1)', between(4.5, 7), 'cubic-bezier(0.45, 0, 0.3, 1)');
+    };
+
+    // A stack of bricks and the places it can be: on the foot of the L beside the crane, and on the roofs.
+    const yard = [71.9, 21.6];
+    const roofs = [
+      [5.5, 0],
+      [22, 0],
+      [36.5, 0],
+      [53, 0],
+      [66, 0]
+    ];
+    const load = find('.load');
+    const above = load.nextElementSibling;
+    let place = yard;
+    const hang = () => {
+      load.style.setProperty('--x', 5.9);
+      load.style.setProperty('--y', 3.2);
+      crane.hoist.append(load);
+      crane.sling.style.opacity = 1;
+    };
+    const drop = () => {
+      load.style.setProperty('--x', place[0] - 1.1);
+      load.style.setProperty('--y', place[1] - 1.6);
+      above.before(load);
+      crane.sling.style.opacity = '';
+    };
+    const lift = async () => {
+      const goal = place !== yard && Math.random() < 0.6 ? yard : pick(roofs.filter(roof => roof !== place));
+      await travel(place[0]);
+      await lower(place[1] - 0.4);
+      await wait(between(0.3, 0.7));
+      hang();
+      await wait(0.25);
+      move(crane.jib, 'rotate(-0.12deg)', 0.6, 'ease-out').catch(() => {});
+      await lower(high, 1.25);
+      await wait(between(0.1, 0.5));
+      await travel(goal[0], 1.3);
+      await lower(goal[1] - 0.4, 1.25);
+      await wait(0.3);
+      place = goal;
+      drop();
+      move(crane.jib, 'none', 0.6, 'ease-in-out').catch(() => {});
+      await wait(between(0.3, 0.8));
+      await lower(high);
+    };
+    // A meteor ends all of it before long, and the building starts again. Everything here is measured in the logo's unit too,
+    // with 0 0 at the top left of the T. Two canvases exist only while it happens: the sky behind the page, and the air in front of the logo.
+    const tone = { night: '#141414', paper: '#f2f2f2', yellow: '#f0b429', side: '#2c2c2a', brass: '#7d5d16' };
+    const chunks = ['#f2f2f2', '#f2f2f2', '#e6e5e2', '#d6d5d1'];
+    const rock = ['#2f2e2b', '#45433f', '#5e5b55', '#7a766e'];
+    const ease = n => 1 - (1 - n) ** 3;
+    const clamp = n => Math.min(1, Math.max(0, n));
+    const spot = (x, y, a, b, turn) => [x + a * Math.cos(turn) - b * Math.sin(turn), y + a * Math.sin(turn) + b * Math.cos(turn)];
+    const box = (x, y, w, h) => [
+      [x, y],
+      [x + w, y],
+      [x + w, y + h],
+      [x, y + h]
+    ];
+    const trace = (pen, points) => {
+      points.forEach(([x, y], i) => (i ? pen.lineTo(x, y) : pen.moveTo(x, y)));
+      pen.closePath();
+    };
+
+    // Breaks a shape into the regions around random points, small ones near the hit and larger ones further away.
+    const shatter = (shape, hit, fine = 1) => {
+      const xs = shape.map(point => point[0]);
+      const ys = shape.map(point => point[1]);
+      const [left, right, top, bottom] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+      const seeds = [];
+      for (let i = (right - left) * (bottom - top) * 2 + 12; i > 0; i--) {
+        const seed = [between(left, right), between(top, bottom)];
+        const apart = (1.7 + Math.hypot(seed[0] - hit[0], seed[1] - hit[1]) * 0.06) * fine;
+        if (seeds.every(other => Math.hypot(other[0] - seed[0], other[1] - seed[1]) > apart)) seeds.push(seed);
+      }
+      return seeds.map(seed => {
+        let piece = shape;
+        for (const other of seeds) {
+          if (other === seed) continue;
+          const [nx, ny] = [other[0] - seed[0], other[1] - seed[1]];
+          const limit = (nx * (other[0] + seed[0]) + ny * (other[1] + seed[1])) / 2;
+          const next = [];
+          piece.forEach((a, i) => {
+            const b = piece[(i + 1) % piece.length];
+            const da = nx * a[0] + ny * a[1] - limit;
+            const db = nx * b[0] + ny * b[1] - limit;
+            if (da <= 0) next.push(a);
+            if (da * db < 0) next.push([a[0] + ((b[0] - a[0]) * da) / (da - db), a[1] + ((b[1] - a[1]) * da) / (da - db)]);
+          });
+          piece = next;
+        }
+        return piece;
+      }).filter(piece => piece.length > 2);
+    };
+
+    const floor = 30;
+    const meteor = () => new Promise((done, stop) => {
+      const pens = ['sky', 'air'].map(name => {
+        const canvas = document.createElement('canvas');
+        canvas.className = name;
+        canvas.setAttribute('aria-hidden', 'true');
+        document.body.append(canvas);
+        return canvas.getContext('2d');
+      });
+      const [sky, air] = pens;
+      const view = {};
+      const fit = () => {
+        maker.style.transform = '';
+        const place = maker.getBoundingClientRect();
+        view.u = parseFloat(getComputedStyle(maker).getPropertyValue('--u'));
+        view.x = place.left;
+        view.y = place.top;
+        view.line = parseFloat(getComputedStyle(find('.jib path')).strokeWidth) / view.u;
+        air.canvas.style.height = place.top + scrollY + floor * view.u + 'px';
+        for (const pen of pens) {
+          const { width, height } = pen.canvas.getBoundingClientRect();
+          pen.dots = Math.min(devicePixelRatio, 2.5, Math.sqrt(9e6 / (width * height)));
+          pen.canvas.width = Math.round(width * pen.dots);
+          pen.canvas.height = Math.round(height * pen.dots);
+        }
+        view.left = -view.x / view.u;
+        view.right = (innerWidth - view.x) / view.u;
+        view.top = -view.y / view.u;
+      };
+      const clear = (pen, x = 0, y = 0) => {
+        pen.setTransform(1, 0, 0, 1, 0, 0);
+        pen.clearRect(0, 0, pen.canvas.width, pen.canvas.height);
+        const scale = pen.dots * view.u;
+        pen.setTransform(scale, 0, 0, scale, view.x * pen.dots + x * scale, (view.y + (pen === air ? scrollY : 0)) * pen.dots + y * scale);
+      };
+      fit();
+      addEventListener('resize', fit);
+
+      const hit = [between(24, 58), 2.4];
+      const start = [view.left + (view.right - view.left) * between(0.04, 0.16), view.top - 9];
+      const way = Math.hypot(hit[0] - start[0], hit[1] - start[1]);
+      const aim = [(hit[0] - start[0]) / way, (hit[1] - start[1]) / way];
+      const course = Math.atan2(aim[1], aim[0]);
+      const size = 5.2;
+      const coming = 2.5;
+      const stone = Array.from({ length: 11 }, (_, i) => {
+        const turn = ((i + between(-0.28, 0.28)) / 11) * Math.PI * 2;
+        const reach = size * between(0.86, 1.04);
+        return [Math.cos(turn) * reach, Math.sin(turn) * reach];
+      });
+
+      const rays = Array.from({ length: 22 }, (_, i) => ({
+        turn: ((i + between(-0.35, 0.35)) / 22) * Math.PI * 2,
+        long: between(14, 25) * (i % 3 ? 1 : 1.7),
+        wide: between(0.35, 0.8),
+        fill: i % 3 === 1 ? tone.yellow : tone.paper
+      }));
+
+      // What throws a shadow while the light comes closer: the letters as they are drawn.
+      const casters = [...maker.querySelectorAll('.whole, .sign')].flatMap(svg => {
+        const place = svg.getBoundingClientRect();
+        const [x, y] = [(place.left - view.x) / view.u, (place.top - view.y) / view.u];
+        return shapes.get(svg.querySelector('path:not(.depth)')).map(line => line.map(point => [point[0] + x, point[1] + y]));
+      });
+      const shadows = light => {
+        sky.beginPath();
+        for (const line of casters) {
+          line.forEach((a, i) => {
+            const b = line[(i + 1) % line.length];
+            const [far, away] = [b, a].map(([x, y]) => {
+              const reach = 400 / Math.max(1, Math.hypot(x - light[0], y - light[1]));
+              return [x + (x - light[0]) * reach, y + (y - light[1]) * reach];
+            });
+            const quad = [a, b, far, away];
+            const area = quad.reduce((sum, [x, y], k) => sum + x * quad[(k + 1) % 4][1] - y * quad[(k + 1) % 4][0], 0);
+            trace(sky, area < 0 ? quad.reverse() : quad);
+          });
+        }
+        sky.fillStyle = tone.night;
+        sky.fill();
+      };
+
+      const bodies = [];
+      const specks = [];
+      const heap = new Float32Array(600);
+      const slot = x => Math.min(599, Math.max(0, Math.round(x + 300)));
+      const throwBody = (shape, look, push = 1) => {
+        const x = shape.reduce((sum, point) => sum + point[0], 0) / shape.length;
+        const y = shape.reduce((sum, point) => sum + point[1], 0) / shape.length;
+        const far = Math.hypot(x - hit[0], y - hit[1]);
+        const blow = 58 * Math.exp(-far / 15) * push;
+        const [dx, dy] = far ? [(x - hit[0]) / far, (y - hit[1]) / far] : [0, 1];
+        const area = Math.abs(shape.reduce((sum, [a, b], i) => sum + a * shape[(i + 1) % shape.length][1] - b * shape[(i + 1) % shape.length][0], 0)) / 2;
+        bodies.push({
+          x,
+          y,
+          shape: shape.map(point => [point[0] - x, point[1] - y]),
+          vx: dx * blow * between(0.6, 1.2) + aim[0] * 30 * Math.exp(-far / 12) + between(-2, 2),
+          vy: dy * blow * between(0.4, 0.9) - between(4, 26) * Math.exp(-far / 20) * push,
+          turn: 0,
+          spin: between(-1, 1) * (1.2 + blow * 0.11),
+          wakes: far * 0.011 + (far > 14 ? between(0, 0.3) : between(0, 0.04)),
+          moved: 0,
+          bounces: 0,
+          area,
+          ...look,
+          lines: look.lines?.map(([a, b, c, d]) => [a - x, b - y, c - x, d - y]),
+          hole: look.hole?.map(([a, b]) => [a - x, b - y])
+        });
+      };
+      const puff = (x, y, strength) => {
+        specks.push({ kind: 'puff', x, y, vx: between(-1, 1) * strength, vy: -between(0.1, 0.7) * strength, size: between(0.5, 1.7), age: 0, life: between(0.6, 1.8) });
+      };
+
+      const breakAll = () => {
+        // the crane was at work: it breaks from where everything on it is right now
+        const where = element => {
+          const spot = element.getBoundingClientRect();
+          return [(spot.left + spot.width / 2 - view.x) / view.u, (spot.top - view.y) / view.u];
+        };
+        const [cart] = where(crane.trolley);
+        const [hook, block] = where(crane.hoist);
+        const bricks = where(load);
+        const reach = new DOMMatrix(getComputedStyle(crane.top).transform).a;
+        const seen = x => 78 + (x - 78) * reach;
+        for (const animation of maker.getAnimations({ subtree: true })) animation.cancel();
+        maker.classList.add('struck');
+        const slabs = [box(0, 0, 28, 8.4), box(10, 8.4, 8, 21.6), box(31, 0, 28, 8.4), box(31, 8.4, 8.2, 13.2), box(50.8, 14, 8.2, 7.6), box(31, 21.6, 28, 8.4), box(62, 0, 8.4, 21.6), box(62, 21.6, 23, 8.4)];
+        for (const slab of slabs) for (const piece of shatter(slab, hit)) throwBody(piece, { fill: pick(chunks), side: tone.side });
+
+        // the crane, cut where the meteor goes through the jib
+        const iron = { fill: tone.yellow, side: tone.brass };
+        const cross = Math.min(68, Math.max(12, 78 + (hit[0] - (aim[0] / aim[1]) * (hit[1] + 9) - 78) / reach));
+        const cuts = [-2.5, cross * 0.45, cross - 3, cross + 3, (cross + 76) / 2 + 2, 76, 89];
+        cuts.slice(1).forEach((to, i) => {
+          const from = cuts[i];
+          const lines = [
+            [Math.max(0, from), -10, to, -10],
+            [from, -8, to, -8]
+          ];
+          for (let x = 75.5, low = true; x > from + 0.1; x -= 2.5, low = !low) if (x <= to && x - 2.5 >= from - 0.1) lines.push([x, low ? -8 : -10, x - 2.5, low ? -10 : -8]);
+          throwBody(box(seen(from), -10, (to - from) * reach, 2), { lines: lines.map(([a, b, c, d]) => [seen(a), b, seen(c), d]), area: 6 }, 0.8);
+        });
+        for (let y = -7; y < 21; y += 7.15) {
+          const lines = [
+            [76.6, y, 76.6, y + 7.15],
+            [79.4, y, 79.4, y + 7.15],
+            [76.6, y, 79.4, y + 3.6],
+            [79.4, y + 3.6, 76.6, y + 7.15],
+            [76.6, y + 3.6, 79.4, y + 3.6]
+          ];
+          throwBody(box(76.4, y, 3.2, 7.15), { lines, area: 6 });
+        }
+        throwBody([[77.5, -16], [78.5, -16], [79.4, -7], [76.6, -7]], { lines: [[76.6, -7, 77.5, -16], [77.5, -16, 78.5, -16], [78.5, -16, 79.4, -7], [79.4, -7, 76.6, -7], [77.1, -13, 78.9, -13]], area: 4 });
+        for (const [a, b, c, d] of [[78, -16.5, seen(50), -10], [78, -16.5, seen(22), -10], [78, -16.5, seen(88), -10]]) {
+          const parts = Math.ceil(Math.abs(c - a) / 14);
+          for (let i = 0; i < parts; i++) {
+            const at = n => [a + ((c - a) * n) / parts, b + ((d - b) * n) / parts];
+            const [from, to] = [at(i), at(i + 1)];
+            throwBody([from, to, [to[0], to[1] + 0.1], [from[0], from[1] + 0.1]], { lines: [[...from, ...to]], area: 0.5 }, 0.7);
+          }
+        }
+        throwBody(box(seen(84.5), -8.8, 4.5 * reach, 4.4), iron);
+        throwBody(box(seen(73.6), -8, 2.5 * reach, 3.6), { ...iron, hole: box(seen(74.2), -7.1, reach, 1.4) });
+        throwBody(box(76, -8.4, 4, 1.6), iron);
+        throwBody(box(cart - 2, -8.3, 4, 0.9), iron);
+        throwBody(box(hook - 0.8, block, 1.6, 1.4), iron);
+        throwBody(box(hook - 0.4, block + 1.4, 0.8, 1.3), { lines: [[hook, block + 1.4, hook, block + 1.7], [hook, block + 1.7, hook + 0.4, block + 2.1], [hook + 0.4, block + 2.1, hook, block + 2.5], [hook, block + 2.5, hook - 0.4, block + 2.1]], area: 0.5 });
+        const cord = Math.ceil((block + 8) / 6);
+        for (let i = 0; i < cord; i++) {
+          const [top, long] = [-8 + ((block + 8) * i) / cord, (block + 8) / cord];
+          throwBody(box(cart - 0.1, top, 0.2, long), { lines: [[cart, top, cart, top + long]], area: 0.5 });
+        }
+        for (let i = 0; i < 6; i++) throwBody(box(bricks[0] - 1.1 + (i % 2) * 1.15, bricks[1] + Math.floor(i / 2) * 0.57, 1.03, 0.46), iron);
+        const round = stone.map(point => [point[0] * 0.95 + hit[0], point[1] * 0.95 + hit[1]]);
+        for (const piece of shatter(round, hit, 1.1)) throwBody(piece, { fill: Math.random() < 0.2 ? tone.yellow : pick(rock), side: '#0c0c0c' }, 1.1);
+
+        for (let i = 0; i < 46; i++) puff(hit[0] + between(-5, 5), hit[1] + between(-4, 6), pick([14, 30, 52]));
+        for (let i = 0; i < 90; i++) {
+          const turn = between(0, Math.PI * 2);
+          const speed = between(12, 85);
+          const spark = i < 38;
+          specks.push({
+            kind: spark ? 'spark' : 'grit',
+            x: hit[0],
+            y: hit[1],
+            vx: Math.cos(turn) * speed + aim[0] * 14,
+            vy: Math.sin(turn) * speed * 0.8 - 18,
+            size: spark ? 0.24 : between(0.18, 0.62),
+            fill: spark ? pick([tone.yellow, tone.yellow, tone.paper]) : pick(chunks),
+            age: 0,
+            life: spark ? between(0.35, 0.9) : between(1, 2)
+          });
+        }
+        // the street name jumps from the shock
+        maker.querySelectorAll('.sign').forEach(sign => {
+          const near = Math.abs(parseFloat(sign.style.getPropertyValue('--x')) - hit[0]);
+          play(sign, [{ transform: 'none' }, { transform: 'translateY(14%)', offset: 0.3 }, { transform: 'translateY(-3%)', offset: 0.7 }, { transform: 'none' }], { duration: 420, delay: near * 5, easing: 'ease-out' }).catch(() => {});
+        });
+        play(ground, [{ opacity: 1, transform: 'scaleX(0)' }, { opacity: 1, transform: 'none' }], { duration: 380, easing: 'cubic-bezier(0.16, 0.8, 0.28, 1)' }).catch(() => {});
+        ground.style.opacity = 1;
+      };
+
+      const step = (seconds, age) => {
+        for (const body of bodies) {
+          if (age < body.wakes) continue;
+          if (body.rests !== undefined) {
+            body.turn += (body.rests - body.turn) * (1 - Math.exp(-body.falls * seconds));
+            body.x += body.vx * seconds;
+            body.vx *= Math.exp(-9 * seconds);
+            body.y = body.level - Math.max(...body.shape.map(([a, b]) => a * Math.sin(body.turn) + b * Math.cos(body.turn)));
+            continue;
+          }
+          body.vy += 82 * seconds;
+          body.x += body.vx * seconds;
+          body.y += body.vy * seconds;
+          body.turn += body.spin * seconds;
+          body.moved = Math.min(1, body.moved + seconds * 5);
+          const low = Math.max(...body.shape.map(([a, b]) => a * Math.sin(body.turn) + b * Math.cos(body.turn)));
+          const level = floor - heap[slot(body.x)];
+          if (body.y + low < level || body.vy < 0) continue;
+          body.y = level - low;
+          if (body.vy > 26 && body.area > 3 && Math.random() < 0.5) puff(body.x, level, 9);
+          if (body.vy > 13 && body.bounces++ < 2) {
+            body.vy *= -0.26;
+            body.vx *= 0.6;
+            body.spin = body.spin * -0.35 + body.vx * 0.04;
+            continue;
+          }
+          // it comes to rest on the side that is nearly down, and what falls later lies on top of it
+          body.level = level;
+          let least = Infinity;
+          const longest = Math.max(...body.shape.map(([x, y], i) => Math.hypot(x - body.shape[(i + 1) % body.shape.length][0], y - body.shape[(i + 1) % body.shape.length][1])));
+          body.shape.forEach(([x, y], i) => {
+            const [a, b] = body.shape[(i + 1) % body.shape.length];
+            if (Math.hypot(a - x, b - y) < (body.lines ? longest * 0.7 : 0.5)) return;
+            const off = Math.PI / 2 - Math.atan2(x - a, b - y) - body.turn;
+            const short = Math.atan2(Math.sin(off), Math.cos(off));
+            if (Math.abs(short) < Math.abs(least)) least = short;
+          });
+          body.rests = body.turn + (least === Infinity ? 0 : least);
+          body.falls = 13 / (1 + Math.abs(least) * 1.6);
+          const wide = Math.max(1, Math.sqrt(body.area) * 1.2);
+          for (let x = -wide / 2; x <= wide / 2; x++) heap[slot(body.x + x)] += (body.area / wide) * 0.2;
+        }
+        for (const speck of specks) {
+          speck.age += seconds;
+          const drag = Math.exp(-(speck.kind === 'puff' ? 3.2 : 0.6) * seconds);
+          speck.vx *= drag;
+          speck.vy = speck.vy * drag + (speck.kind === 'puff' ? 0 : 60 * seconds);
+          speck.x += speck.vx * seconds;
+          speck.y += speck.vy * seconds;
+          if (speck.kind === 'grit' && speck.y > floor - speck.size) {
+            speck.y = floor - speck.size;
+            speck.vy *= -0.3;
+            speck.vx *= 0.7;
+          }
+        }
+      };
+
+      const drawBodies = sunk => {
+        air.lineCap = 'square';
+        air.lineWidth = view.line;
+        for (const body of bodies) {
+          const y = body.y + sunk;
+          if (body.lines) {
+            air.beginPath();
+            for (const [a, b, c, d] of body.lines) {
+              air.moveTo(...spot(body.x, y, a, b, body.turn));
+              air.lineTo(...spot(body.x, y, c, d, body.turn));
+            }
+            air.strokeStyle = tone.yellow;
+            air.stroke();
+            continue;
+          }
+          const points = body.shape.map(([a, b]) => spot(body.x, y, a, b, body.turn));
+          const deep = 0.08 + body.moved * Math.min(0.6, 0.2 + Math.sqrt(body.area) * 0.12);
+          // its side and its shadow, then its face
+          air.beginPath();
+          points.forEach((a, i) => {
+            const b = points[(i + 1) % points.length];
+            if (b[1] - a[1] - (b[0] - a[0]) <= 0) return;
+            trace(air, [a, b, [b[0] + deep, b[1] + deep], [a[0] + deep, a[1] + deep]]);
+          });
+          air.fillStyle = body.side;
+          air.fill();
+          air.beginPath();
+          trace(air, points);
+          air.fillStyle = body.fill;
+          air.fill();
+          if (!body.hole) continue;
+          air.beginPath();
+          trace(air, body.hole.map(([a, b]) => spot(body.x, y, a, b, body.turn)));
+          air.fillStyle = tone.night;
+          air.fill();
+        }
+      };
+      const drawDust = () => {
+        air.beginPath();
+        for (const speck of specks) {
+          const n = speck.age / speck.life;
+          if (speck.kind !== 'puff' || n >= 1) continue;
+          const wide = speck.size * (0.6 + ease(Math.min(1, n * 2.5)) * 1.9) * (1 - n ** 3);
+          air.moveTo(speck.x + wide, speck.y);
+          air.arc(speck.x, speck.y, wide, 0, Math.PI * 2);
+        }
+        air.fillStyle = '#2a2926';
+        air.fill();
+      };
+      const drawSpecks = () => {
+        for (const speck of specks) {
+          const left = 1 - speck.age / speck.life;
+          if (left <= 0 || speck.kind === 'puff') continue;
+          if (speck.kind === 'spark') {
+            air.globalAlpha = 1;
+            air.strokeStyle = speck.fill;
+            air.lineWidth = speck.size * left;
+            air.beginPath();
+            air.moveTo(speck.x, speck.y);
+            air.lineTo(speck.x - speck.vx * 0.045, speck.y - speck.vy * 0.045);
+            air.stroke();
+          } else {
+            air.globalAlpha = Math.min(1, left * 4);
+            air.fillStyle = speck.fill;
+            air.fillRect(speck.x - speck.size / 2, speck.y - speck.size / 2, speck.size, speck.size);
+          }
+        }
+        air.globalAlpha = 1;
+      };
+      const drawMeteor = (x, y, scale, rush, time) => {
+        // the tail: three flat tongues, one inside the other
+        const long = (13 + 46 * rush) * scale;
+        for (const [fill, reach, wide, beat] of [[tone.brass, 1, 0.98, 17], [tone.yellow, 0.66, 0.78, 23], [tone.paper, 0.34, 0.46, 31]]) {
+          const edge = side => Array.from({ length: 9 }, (_, i) => {
+            const n = i / 8;
+            const flutter = i ? Math.sin(time * beat + i * 1.9 + side) * 0.11 * n : 0;
+            return spot(x, y, -long * reach * n, side * size * scale * wide * ((1 - n) ** 0.85 + flutter * (1 - n)), course);
+          });
+          air.beginPath();
+          trace(air, [...edge(1), ...edge(-1).reverse()]);
+          air.fillStyle = fill;
+          air.fill();
+        }
+        // the stone, facet by facet: hot where it meets the air, dark on its back
+        const turn = time * 1.3;
+        const points = stone.map(([a, b]) => spot(x, y, a * scale, b * scale, turn));
+        const peak = spot(x, y, size * 0.24 * scale, -size * 0.2 * scale, course);
+        points.forEach((a, i) => {
+          const b = points[(i + 1) % points.length];
+          const front = Math.cos(Math.atan2((a[1] + b[1]) / 2 - y, (a[0] + b[0]) / 2 - x) - course);
+          air.beginPath();
+          trace(air, [a, b, peak]);
+          air.fillStyle = air.strokeStyle = front > 0.86 ? tone.paper : front > 0.55 ? tone.yellow : front > 0.2 ? '#a87c1d' : rock[Math.min(3, Math.floor((front + 1) * 2.6))];
+          air.lineWidth = 0.04;
+          air.fill();
+          air.stroke();
+        });
+      };
+
+      let before;
+      let time = 0;
+      let age = 0;
+      let slow = 0;
+      let struck = false;
+      let leaving = false;
+      const lasts = 4.1;
+      const finish = () => {
+        removeEventListener('resize', fit);
+        for (const pen of pens) pen.canvas.remove();
+        maker.style.transform = '';
+      };
+      const frame = now => {
+        if (!alive) {
+          finish();
+          return stop();
+        }
+        const seconds = Math.min(0.034, (now - (before ?? now)) / 1000);
+        before = now;
+        time += seconds;
+        if (!struck) {
+          const n = clamp(time / coming);
+          const rush = n ** 2.6;
+          const scale = 0.28 + 0.72 * rush;
+          const light = [start[0] + (hit[0] - start[0]) * rush, start[1] + (hit[1] - start[1]) * rush];
+          clear(sky);
+          sky.fillStyle = `rgba(240, 180, 41, ${0.02 * Math.min(1, n * 3) + 0.13 * n ** 3})`;
+          sky.fillRect(view.left - 1, view.top - 1, view.right - view.left + 2, sky.canvas.height / sky.dots / view.u + 2);
+          shadows(light);
+          clear(air);
+          if (Math.random() < seconds * 40 * n) specks.push({ kind: 'grit', x: light[0], y: light[1], vx: -aim[0] * 12 + between(-5, 5), vy: -aim[1] * 12 + between(-5, 5), size: between(0.15, 0.4), fill: tone.yellow, age: 0, life: between(0.4, 0.9) });
+          step(seconds, 0);
+          drawSpecks();
+          drawMeteor(...light, scale, rush, time);
+          if (n === 1) {
+            struck = true;
+            breakAll();
+          }
+        } else {
+          // the moment of the hit almost stands still, then time runs again
+          age += seconds;
+          slow = age < 0.08 ? 0.02 : 0.3 + 0.7 * clamp((age - 0.08) / 0.4);
+          view.passed = (view.passed || 0) + seconds * slow;
+          for (let i = 0; i < 2; i++) step((seconds * slow) / 2, view.passed);
+          const shock = 1.1 * Math.exp(-age * 5.5);
+          const [x, y] = [Math.sin(age * 71) * shock, Math.sin(age * 93 + 1) * shock * 0.8];
+          maker.style.transform = shock > 0.01 ? `translate(${x * view.u}px, ${y * view.u}px)` : '';
+          clear(sky);
+          sky.fillStyle = `rgba(240, 180, 41, ${0.15 * Math.exp(-age * 4)})`;
+          sky.fillRect(view.left - 1, view.top - 1, view.right - view.left + 2, sky.canvas.height / sky.dots / view.u + 2);
+          const sunk = 26 * clamp((age - (lasts - 1.2)) / 1.1) ** 2.2;
+          clear(air, x, y);
+          drawDust();
+          drawBodies(sunk);
+          drawSpecks();
+          if (age < 0.34) {
+            const open = ease(age / 0.34);
+            for (const ray of rays) {
+              const [near, far] = [ray.long * open * 0.8, ray.long * (0.3 + open * 0.7)];
+              const wide = ray.wide * (1 - open);
+              air.beginPath();
+              trace(air, [spot(...hit, near, 0, ray.turn), spot(...hit, near + (far - near) * 0.35, wide, ray.turn), spot(...hit, far, 0, ray.turn), spot(...hit, near + (far - near) * 0.35, -wide, ray.turn)]);
+              air.fillStyle = ray.fill;
+              air.fill();
+            }
+            if (age < 0.13) {
+              air.beginPath();
+              air.arc(...hit, 7.5 * (1 - (age / 0.13) ** 2), 0, Math.PI * 2);
+              air.fillStyle = tone.paper;
+              air.fill();
+            }
+          }
+          if (age < 0.75) {
+            const open = clamp((age - 0.05) / 0.7);
+            air.globalAlpha = (1 - open) * 0.7;
+            air.strokeStyle = tone.paper;
+            air.lineWidth = 0.5 * (1 - open) + 0.02;
+            air.beginPath();
+            air.arc(...hit, 6 + ease(open) * 62, 0, Math.PI * 2);
+            air.stroke();
+            air.globalAlpha = 1;
+          }
+          if (!leaving && age > lasts - 1.1) {
+            leaving = true;
+            maker.querySelectorAll('.sign').forEach((sign, i) => {
+              sign.style.transform = 'translateY(112%)';
+              play(sign, [{ transform: 'none' }, { transform: 'translateY(112%)' }], { duration: 480, delay: i * 45, easing: 'cubic-bezier(0.6, 0, 0.8, 0.3)', fill: 'backwards' }).catch(() => {});
+            });
+          }
+          if (age > lasts) {
+            ground.style.opacity = '';
+            finish();
+            return done();
+          }
+        }
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    });
+
+    // tglstudios.com/#meteor shows the first one right away
+    let now = location.hash === '#meteor';
+    const work = async () => {
+      await wait(0.6);
+      if (Math.random() < 0.7) await lift();
+      for (;;) {
+        const dice = Math.random();
+        if (dice < 0.45) await slew();
+        else if (dice < 0.8) await lift();
+        else await travel(between(6, 70));
+        await wait(between(1, 4));
+      }
+    };
+    // The building takes five seconds, so the meteor shows up 10 to 15 seconds after the page opens, and again in every round.
+    const fate = async () => {
+      const soon = now;
+      now = false;
+      await wait(soon ? 0.9 : between(5, 10));
+      await meteor();
+      await wait(0.35);
+      // both in one go, or the finished logo would show for a moment in between
+      rest();
+      build();
+    };
+
+    const live = () => {
+      maker.classList.remove('first');
+      if (calm.matches || alive) return;
+      alive = true;
+      work().catch(() => {});
+      fate().catch(() => {});
+    };
+    const rest = () => {
+      alive = false;
+      for (const animation of maker.getAnimations({ subtree: true })) animation.cancel();
+      for (const part of [...Object.values(crane), ...maker.querySelectorAll('.sign'), ground]) part.style.transform = '';
+      ground.style.opacity = '';
+      place = yard;
+      drop();
+      at = 45;
+      hung = high;
+    };
+    const build = () => {
+      maker.classList.remove('struck');
+      maker.classList.add('first');
+      const building = maker.getAnimations({ subtree: true });
+      look();
+      Promise.all(building.map(animation => animation.finished)).then(live, () => {});
+    };
+    calm.addEventListener('change', () => {
+      if (calm.matches) {
+        maker.classList.remove('struck');
+        rest();
+      } else live();
+    });
+    build();
+  })();
+</script>
+</body>
+</html>
